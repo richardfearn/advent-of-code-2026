@@ -15,6 +15,7 @@ repositories {
 
 dependencies {
     implementation("com.google.guava:guava:33.8.0-jre")
+    implementation("org.jgrapht:jgrapht-core:1.5.3")
     testImplementation(platform("org.junit:junit-bom:5.10.0"))
     testImplementation("org.junit.jupiter:junit-jupiter")
     testImplementation("org.assertj:assertj-core:3.27.7")
