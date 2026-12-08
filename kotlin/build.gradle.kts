@@ -16,6 +16,7 @@ repositories {
 dependencies {
     implementation("com.google.guava:guava:33.8.0-jre")
     implementation("org.jgrapht:jgrapht-core:1.5.3")
+    implementation(files("/usr/lib64/z3/com.microsoft.z3.jar"))
     testImplementation(platform("org.junit:junit-bom:5.10.0"))
     testImplementation("org.junit.jupiter:junit-jupiter")
     testImplementation("org.assertj:assertj-core:3.27.7")
@@ -24,6 +25,8 @@ dependencies {
 
 tasks.test {
     useJUnitPlatform()
+
+    environment("LD_LIBRARY_PATH", "/usr/lib64/z3")
 
     testLogging {
         events(
