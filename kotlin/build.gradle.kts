@@ -5,6 +5,10 @@ plugins {
     id("org.jlleitschuh.gradle.ktlint") version "15.0.1"
 }
 
+ktlint {
+    version = "2.0.0"
+}
+
 repositories {
     mavenCentral()
 }
